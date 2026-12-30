@@ -36,7 +36,7 @@ const developer = {
 ### QuizFlow
 
 <a href="https://github.com/yashvardhanmishra79-commits/QuizFlow-Mern">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=yashvardhanmishra79-commits&repo=QuizFlow-Mern&bg_color=FAF9FF&title_color=8B5CF6&text_color=1E1B2E&icon_color=8B5CF6&border_color=E9D5FF" alt="QuizFlow-Mern GitHub repository card" />
+  <img src="https://github-stats-extended.vercel.app/api/pin/?username=yashvardhanmishra79-commits&repo=QuizFlow-Mern&bg_color=FAF9FF&title_color=8B5CF6&text_color=1E1B2E&icon_color=8B5CF6&border_color=E9D5FF" alt="QuizFlow-Mern GitHub repository card" />
 </a>
 
 A full-stack quiz management platform for coaching institutes, with separate administrator and student workflows.
@@ -59,7 +59,7 @@ A full-stack quiz management platform for coaching institutes, with separate adm
 ### ReVoid
 
 <a href="https://github.com/yashvardhanmishra79-commits/ReVoid">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=yashvardhanmishra79-commits&repo=ReVoid&bg_color=FAF9FF&title_color=8B5CF6&text_color=1E1B2E&icon_color=8B5CF6&border_color=E9D5FF" alt="ReVoid GitHub repository card" />
+  <img src="https://github-stats-extended.vercel.app/api/pin/?username=yashvardhanmishra79-commits&repo=ReVoid&bg_color=FAF9FF&title_color=8B5CF6&text_color=1E1B2E&icon_color=8B5CF6&border_color=E9D5FF" alt="ReVoid GitHub repository card" />
 </a>
 
 An in-development, mobile-first esports tournament platform for Free Fire India, Free Fire MAX, and configurable tournament formats.
@@ -74,6 +74,10 @@ An in-development, mobile-first esports tournament platform for Free Fire India,
 [**💻 Source Code**](https://github.com/yashvardhanmishra79-commits/ReVoid)
 
 ### Personal Portfolio
+
+<a href="https://github.com/yashvardhanmishra79-commits/yashvardhan-portfolio">
+  <img src="https://github-stats-extended.vercel.app/api/pin/?username=yashvardhanmishra79-commits&repo=yashvardhan-portfolio&bg_color=FAF9FF&title_color=8B5CF6&text_color=1E1B2E&icon_color=8B5CF6&border_color=E9D5FF" alt="Personal portfolio GitHub repository card" />
+</a>
 
 My personal developer portfolio showcasing my skills, projects, and background.
 
@@ -114,9 +118,15 @@ const mindset = {
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=yashvardhanmishra79-commits&show_icons=true&bg_color=FAF9FF&title_color=8B5CF6&text_color=1E1B2E&icon_color=A78BFA&border_color=E9D5FF" alt="GitHub stats card" />
+<img src="https://github-stats-extended.vercel.app/api?username=yashvardhanmishra79-commits&show_icons=true&include_all_commits=true&bg_color=FAF9FF&title_color=8B5CF6&text_color=1E1B2E&icon_color=A78BFA&border_color=E9D5FF" alt="GitHub statistics: commits, stars, pull requests, and issues" />
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=yashvardhanmishra79-commits&layout=compact&bg_color=FAF9FF&title_color=8B5CF6&text_color=1E1B2E&border_color=E9D5FF" alt="Top languages card" />
+<img src="https://github-stats-extended.vercel.app/api/top-langs/?username=yashvardhanmishra79-commits&layout=compact&langs_count=8&bg_color=FAF9FF&title_color=8B5CF6&text_color=1E1B2E&border_color=E9D5FF" alt="Most-used programming languages across public repositories" />
+
+<img src="https://streak-stats.demolab.com/?user=yashvardhanmishra79-commits&background=FAF9FF&border=E9D5FF&stroke=E9D5FF&ring=8B5CF6&fire=A78BFA&currStreakNum=1E1B2E&sideNums=1E1B2E&currStreakLabel=8B5CF6&sideLabels=6B6478&dates=6B6478" alt="GitHub contribution streak: current and longest streak" />
+
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=yashvardhanmishra79-commits&theme=github" alt="GitHub profile summary and contribution activity" />
+
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=yashvardhanmishra79-commits&theme=github" alt="Programming languages by commit activity" />
 
 </div>
 
@@ -124,7 +134,7 @@ const mindset = {
 
 <div align="center">
 
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=yashvardhanmishra79-commits&background=FAF9FF&border=E9D5FF&stroke=E9D5FF&ring=8B5CF6&fire=A78BFA&currStreakNum=1E1B2E&sideNums=1E1B2E&currStreakLabel=8B5CF6&sideLabels=6B6478&dates=6B6478" alt="GitHub contribution streak" />
+<img src="https://streak-stats.demolab.com/?user=yashvardhanmishra79-commits&background=FAF9FF&border=E9D5FF&stroke=E9D5FF&ring=8B5CF6&fire=A78BFA&currStreakNum=1E1B2E&sideNums=1E1B2E&currStreakLabel=8B5CF6&sideLabels=6B6478&dates=6B6478" alt="GitHub contribution streak" />
 
 </div>
 
