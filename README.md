@@ -122,8 +122,6 @@ const mindset = {
 
 <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=yashvardhanmishra79-commits&layout=compact&langs_count=8&bg_color=FAF9FF&title_color=8B5CF6&text_color=1E1B2E&border_color=E9D5FF" alt="Most-used programming languages across public repositories" />
 
-<img src="https://streak-stats.demolab.com/?user=yashvardhanmishra79-commits&background=FAF9FF&border=E9D5FF&stroke=E9D5FF&ring=8B5CF6&fire=A78BFA&currStreakNum=1E1B2E&sideNums=1E1B2E&currStreakLabel=8B5CF6&sideLabels=6B6478&dates=6B6478" alt="GitHub contribution streak: current and longest streak" />
-
 <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=yashvardhanmishra79-commits&theme=github" alt="GitHub profile summary and contribution activity" />
 
 <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=yashvardhanmishra79-commits&theme=github" alt="Programming languages by commit activity" />
